@@ -1,8 +1,6 @@
 module github.com/formancehq/payments
 
-go 1.22.0
-
-toolchain go1.22.7
+go 1.24
 
 require (
 	github.com/ThreeDotsLabs/watermill v1.3.7
@@ -84,7 +82,7 @@ require (
 	github.com/fatih/color v1.17.0 // indirect
 	github.com/felixge/httpsnoop v1.0.4 // indirect
 	github.com/go-chi/chi v4.1.2+incompatible // indirect
-	github.com/go-chi/chi/v5 v5.1.0 // indirect
+	github.com/go-chi/chi/v5 v5.4.0 // indirect
 	github.com/go-chi/render v1.0.3 // indirect
 	github.com/go-logr/logr v1.4.2 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
