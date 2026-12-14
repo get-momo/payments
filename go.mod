@@ -1,8 +1,6 @@
 module github.com/formancehq/payments
 
-go 1.22.0
-
-toolchain go1.22.7
+go 1.23.0
 
 require (
 	github.com/ThreeDotsLabs/watermill v1.3.7
@@ -40,7 +38,7 @@ require (
 	go.uber.org/dig v1.18.0
 	go.uber.org/fx v1.22.2
 	go.uber.org/mock v0.4.0
-	golang.org/x/oauth2 v0.23.0
+	golang.org/x/oauth2 v0.27.0
 	golang.org/x/sync v0.8.0
 )
 
